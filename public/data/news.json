@@ -1,0 +1,250 @@
+[
+  {
+    "id": "c3-siruvani-thousand-lights",
+    "corridor": "Corridor 3 (Purple Line)",
+    "package_id": "C3-UG-01",
+    "tag": "30th TBM Breakthrough",
+    "headline": "TBM Siruvani Achieves 30th Phase 2 Breakthrough at Thousand Lights Interchange",
+    "summary": "Tunnel Boring Machine Siruvani completed an 888.2m underground drive from Royapettah Govt Hospital to Thousand Lights, linking the future Purple Line shaft beside the operational Blue Line station.",
+    "date": "2026-11-30",
+    "source": "Indian Infrastructure",
+    "url": "https://chennaimetrorail.org",
+    "image": "/news/purple_tbm.webp",
+    "lines_mentioned": [
+      { "corridor": "Corridor 3 (Purple Line)", "label": "Line 3 Purple", "color": "#9333EA" },
+      { "corridor": "Corridor 1 (Blue Line)", "label": "Line 1 Blue", "color": "#2563EB" }
+    ]
+  },
+  {
+    "id": "c3-c5-tbm-hattrick",
+    "corridor": "Corridor 3 (Purple Line)",
+    "package_id": "C3-UG-01",
+    "tag": "TBM Hat-Trick",
+    "headline": "CMRL Logs 72-Hour TBM Hat-Trick Across Kilpauk, Villivakkam & RK Salai",
+    "summary": "TBMs Kaveri, Maruthan, and Adyar completed consecutive breakthroughs across Corridors 3 and 5, advancing deep interchange links near the operational Green Line at Kilpauk.",
+    "date": "2026-11-24",
+    "source": "Metro Rail News",
+    "url": "https://chennaimetrorail.org",
+    "image": "/news/purple_tbm.webp",
+    "lines_mentioned": [
+      { "corridor": "Corridor 3 (Purple Line)", "label": "Line 3 Purple", "color": "#9333EA" },
+      { "corridor": "Corridor 5 (Red Line)", "label": "Line 5 Red", "color": "#DC2626" },
+      { "corridor": "Corridor 2 (Green Line)", "label": "Line 2 Green", "color": "#16A34A" }
+    ]
+  },
+  {
+    "id": "c3-omr-ugirder",
+    "corridor": "Corridor 3 (Purple Line)",
+    "package_id": "C3-ECV-01",
+    "tag": "OMR Viaduct",
+    "headline": "U-Girder Launching Completed Across Sholinganallur IT Corridor Junction",
+    "summary": "Elevated viaduct spans over Sholinganallur OMR are now joined toward SIPCOT Siruseri, preparing the southern super-interchange where Purple and Red Lines converge.",
+    "date": "2026-11-22",
+    "source": "CMRL Project Bulletin",
+    "url": "https://chennaimetrorail.org",
+    "image": "/news/purple_omr.webp",
+    "lines_mentioned": [
+      { "corridor": "Corridor 3 (Purple Line)", "label": "Line 3 Purple", "color": "#9333EA" },
+      { "corridor": "Corridor 5 (Red Line)", "label": "Line 5 Red", "color": "#DC2626" }
+    ]
+  },
+  {
+    "id": "c4-poonamallee-vadapalani-open",
+    "corridor": "Corridor 4 (Yellow Line)",
+    "package_id": "C4-ECV-01",
+    "tag": "Corridor 4 Rollout",
+    "headline": "Poonamallee–Vadapalani 14.64 km Stretch Inaugurated; Six Intermediate Stops Target Mid-2027",
+    "summary": "Six intermediate stations including double-decker Alapakkam, Karambakkam, Valasaravakkam, and Alwarthirunagar finish civil facade works in early 2027 ahead of UTO/ATO CMRS clearances.",
+    "date": "2026-12-03",
+    "source": "Times of India / CMRL",
+    "url": "https://chennaimetrorail.org",
+    "image": "/news/yellow_trials.webp",
+    "lines_mentioned": [
+      { "corridor": "Corridor 4 (Yellow Line)", "label": "Line 4 Yellow", "color": "#EAB308" },
+      { "corridor": "Corridor 5 (Red Line)", "label": "Line 5 Red", "color": "#DC2626" },
+      { "corridor": "Corridor 2 (Green Line)", "label": "Line 2 Green", "color": "#16A34A" }
+    ]
+  },
+  {
+    "id": "c4-eagle-pelican-tbm",
+    "corridor": "Corridor 4 (Yellow Line)",
+    "package_id": "C4-UG-01",
+    "tag": "TBM Tunneling",
+    "headline": "TBMs Eagle & Pelican Hit Underground Milestones on Lighthouse–Boat Club Drive",
+    "summary": "Corridor 4's eastern underground machines crossed dense Mylapore and Boat Club alignment zones with station box D-walls reaching 85% completion.",
+    "date": "2026-11-18",
+    "source": "Projects Today",
+    "url": "https://chennaimetrorail.org",
+    "image": "/news/purple_tbm.webp",
+    "lines_mentioned": [
+      { "corridor": "Corridor 4 (Yellow Line)", "label": "Line 4 Yellow", "color": "#EAB308" }
+    ]
+  },
+  {
+    "id": "c4-nandanam-box",
+    "corridor": "Corridor 4 (Yellow Line)",
+    "package_id": "C4-UG-02",
+    "tag": "3-Layer Interchange",
+    "headline": "Nandanam Yellow Line Concourse Excavation Coordinated Beneath New Anna Salai Portal Piers",
+    "summary": "Cut-and-cover station excavation continues adjacent to operational Blue Line tunnels while TN Highways erects steel portal frames overhead.",
+    "date": "2026-11-25",
+    "source": "Anna Salai Infra Watch",
+    "url": "https://chennaimetrorail.org",
+    "image": "/renders/nandanam/current.webp",
+    "lines_mentioned": [
+      { "corridor": "Corridor 4 (Yellow Line)", "label": "Line 4 Yellow", "color": "#EAB308" },
+      { "corridor": "Corridor 1 (Blue Line)", "label": "Line 1 Blue", "color": "#2563EB" },
+      { "corridor": "Anna Salai Arterial Flyover", "label": "Anna Salai Flyover", "color": "#F97316" }
+    ]
+  },
+  {
+    "id": "c5-kurinji-kolathur",
+    "corridor": "Corridor 5 (Red Line)",
+    "package_id": "C5-ECV-01",
+    "tag": "TBM Breakthrough",
+    "headline": "TBM Kurinji Completes 1.08 km Underground Drive Between Kolathur & Srinivasa Nagar",
+    "summary": "Negotiating tight urban curves and borewell strata, TBM Kurinji broke through on Corridor 5's north-western underground section linking Madhavaram toward Villivakkam.",
+    "date": "2026-11-15",
+    "source": "Tunneling World",
+    "url": "https://chennaimetrorail.org",
+    "image": "/news/purple_tbm.webp",
+    "lines_mentioned": [
+      { "corridor": "Corridor 5 (Red Line)", "label": "Line 5 Red", "color": "#DC2626" }
+    ]
+  },
+  {
+    "id": "c5-porur-doubledeck",
+    "corridor": "Corridor 5 (Red Line)",
+    "package_id": "C5-ECV-01",
+    "tag": "Double-Decker Viaduct",
+    "headline": "Double-Decker Pier Caps Completed Between Porur and Alwarthirunagar",
+    "summary": "Portal piers carrying both Yellow Line (+11.5m deck) and Red Line (+19m upper deck) tracks along Arcot Road have finished curing.",
+    "date": "2026-11-30",
+    "source": "CMRL Engineering Update",
+    "url": "https://chennaimetrorail.org",
+    "image": "/news/red_doubledeck.webp",
+    "lines_mentioned": [
+      { "corridor": "Corridor 5 (Red Line)", "label": "Line 5 Red", "color": "#DC2626" },
+      { "corridor": "Corridor 4 (Yellow Line)", "label": "Line 4 Yellow", "color": "#EAB308" }
+    ]
+  },
+  {
+    "id": "phase2-alstom-driverless",
+    "corridor": "Corridor 3 (Purple Line)",
+    "package_id": "C3-UG-01",
+    "tag": "GoA4 Rolling Stock",
+    "headline": "Alstom Begins Manufacturing 32 Driverless GoA4 Trainsets for Phase 2 at Sri City",
+    "summary": "Automated 3-car stainless steel metro trains designed for unattended Grade of Automation 4 operations are entering production for Corridors 3, 4, and 5.",
+    "date": "2026-11-19",
+    "source": "CMRL / MagicBricks Infra",
+    "url": "https://chennaimetrorail.org",
+    "image": "/news/yellow_trials.webp",
+    "lines_mentioned": [
+      { "corridor": "Corridor 3 (Purple Line)", "label": "Line 3 Purple", "color": "#9333EA" },
+      { "corridor": "Corridor 4 (Yellow Line)", "label": "Line 4 Yellow", "color": "#EAB308" },
+      { "corridor": "Corridor 5 (Red Line)", "label": "Line 5 Red", "color": "#DC2626" }
+    ]
+  },
+  {
+    "id": "c1-central-operations",
+    "corridor": "Corridor 1 (Blue Line)",
+    "package_id": "C1-OP-01",
+    "tag": "Operations",
+    "headline": "Blue & Green Lines Sustain Peak Headways Across Central & Anna Salai Core",
+    "summary": "Continuous settlement monitoring along Anna Salai confirms uninterrupted Blue Line revenue service beneath Nandanam and Thousand Lights Phase 2 works.",
+    "date": "2026-11-20",
+    "source": "CMRL Operations",
+    "url": "https://chennaimetrorail.org",
+    "image": "/news/blue_green_hub.webp",
+    "lines_mentioned": [
+      { "corridor": "Corridor 1 (Blue Line)", "label": "Line 1 Blue", "color": "#2563EB" },
+      { "corridor": "Corridor 2 (Green Line)", "label": "Line 2 Green", "color": "#16A34A" }
+    ]
+  },
+  {
+    "id": "c1-kilambakkam-dpr",
+    "corridor": "Corridor 1 (Blue Line)",
+    "package_id": "C1-OP-01",
+    "tag": "Phase III Extension",
+    "headline": "Airport–Kilambakkam Double-Decker Metro & Highway Proposal Trimmed to ₹24,000 Cr Phase III Package",
+    "summary": "CMRL revised its Phase III DPRs—spanning the 15.46 km Airport–Kilambakkam GST Road double-decker link and Koyambedu–Pattabiram line—ahead of NITI Aayog and Cabinet review.",
+    "date": "2026-11-28",
+    "source": "The Hindu",
+    "url": "https://chennaimetrorail.org",
+    "image": "/news/red_doubledeck.webp",
+    "lines_mentioned": [
+      { "corridor": "Corridor 1 (Blue Line)", "label": "Line 1 Blue (Ext.)", "color": "#2563EB" },
+      { "corridor": "Corridor 6 (Planned)", "label": "Line 6 Planned", "color": "#06B6D4" },
+      { "corridor": "Anna Salai Arterial Flyover", "label": "TN Highways", "color": "#F97316" }
+    ]
+  },
+  {
+    "id": "c2-st-thomas-mrts",
+    "corridor": "Corridor 2 (Green Line)",
+    "package_id": "C2-OP-01",
+    "tag": "Multi-Modal Hub",
+    "headline": "St. Thomas Mount & Vadapalani Concourses Upgrade for Phase 2 & MRTS Integration",
+    "summary": "Green Line interchanges at Vadapalani (Yellow Line footbridge) and St. Thomas Mount (Red Line + MRTS Velachery extension) are synchronizing multi-agency transfers.",
+    "date": "2026-11-16",
+    "source": "CMRL Integration Desk",
+    "url": "https://chennaimetrorail.org",
+    "image": "/news/blue_green_hub.webp",
+    "lines_mentioned": [
+      { "corridor": "Corridor 2 (Green Line)", "label": "Line 2 Green", "color": "#16A34A" },
+      { "corridor": "Corridor 4 (Yellow Line)", "label": "Line 4 Yellow", "color": "#EAB308" },
+      { "corridor": "Corridor 5 (Red Line)", "label": "Line 5 Red", "color": "#DC2626" },
+      { "corridor": "GCC & MRTS Multi-Modal Hub", "label": "MRTS Rail", "color": "#14B8A6" }
+    ]
+  },
+  {
+    "id": "sh-anna-portals",
+    "corridor": "Anna Salai Arterial Flyover",
+    "package_id": "SH-ANNA-FLYOVER",
+    "tag": "Steel Portal Flyover",
+    "headline": "Two-Legged Steel Portal Frames Erected Over Nandanam Metro Box on Anna Salai",
+    "summary": "TN State Highways is assembling 41 prefabricated steel portal frames using shallow 7m foundations that straddle the active Blue Line tunnel roof without transferring axial load.",
+    "date": "2026-12-01",
+    "source": "TN State Highways DIPR",
+    "url": "https://tnhighways.tn.gov.in",
+    "image": "/renders/nandanam/render.webp",
+    "lines_mentioned": [
+      { "corridor": "Anna Salai Arterial Flyover", "label": "Anna Salai Flyover", "color": "#F97316" },
+      { "corridor": "Corridor 1 (Blue Line)", "label": "Line 1 Blue", "color": "#2563EB" },
+      { "corridor": "Corridor 4 (Yellow Line)", "label": "Line 4 Yellow", "color": "#EAB308" }
+    ]
+  },
+  {
+    "id": "gcc-thirumayilai-plaza",
+    "corridor": "GCC & MRTS Multi-Modal Hub",
+    "package_id": "GCC-THIRUMAYILAI-HUB",
+    "tag": "Multi-Modal Plaza",
+    "headline": "Thirumayilai Skywalk & MTC Bus Apron Realignment Begins Along Luz Church Road",
+    "summary": "Greater Chennai Corporation and Southern Railway are integrating MRTS elevated platforms with upcoming CMRL Corridor 3 and 4 deep underground entry plazas.",
+    "date": "2026-11-12",
+    "source": "GCC Urban Mobility",
+    "url": "https://chennaicorporation.gov.in",
+    "image": "/news/thirumayilai_hub.webp",
+    "lines_mentioned": [
+      { "corridor": "GCC & MRTS Multi-Modal Hub", "label": "GCC / MRTS Hub", "color": "#14B8A6" },
+      { "corridor": "Corridor 3 (Purple Line)", "label": "Line 3 Purple", "color": "#9333EA" },
+      { "corridor": "Corridor 4 (Yellow Line)", "label": "Line 4 Yellow", "color": "#EAB308" }
+    ]
+  },
+  {
+    "id": "c6-pattabiram-dpr",
+    "corridor": "Corridor 6 (Planned)",
+    "package_id": "C6-PL-01",
+    "tag": "Phase III DPR",
+    "headline": "Koyambedu–Avadi–Pattabiram Elevated Metro DPR Moves Toward NITI Aayog Appraisal",
+    "summary": "Revised under CMRL's ₹24,000 crore Phase III package, the 21.7 km MTH Road corridor links Green and Red Line transfers at Koyambedu to Ambattur, Avadi, and Pattabiram.",
+    "date": "2026-11-10",
+    "source": "The Hindu / Metro Rail News",
+    "url": "https://chennaimetrorail.org",
+    "image": "/news/yellow_trials.webp",
+    "lines_mentioned": [
+      { "corridor": "Corridor 6 (Planned)", "label": "Line 6 Planned", "color": "#06B6D4" },
+      { "corridor": "Corridor 2 (Green Line)", "label": "Line 2 Green", "color": "#16A34A" },
+      { "corridor": "Corridor 5 (Red Line)", "label": "Line 5 Red", "color": "#DC2626" }
+    ]
+  }
+]

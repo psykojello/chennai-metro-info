@@ -1,0 +1,319 @@
+{
+  "nandanam": {
+    "id": "nandanam",
+    "name": "Nandanam",
+    "coordinates": [80.2412, 13.0317],
+    "structural_type": "multi-level",
+    "depth_or_height": "-22.0m Blue / -14.0m Yellow / +8.5m Flyover",
+    "present_status": "operational",
+    "present_lines": [
+      { "corridor": "Corridor 1 (Blue Line)", "shortLabel": "Line 1 Blue", "color": "#2563EB", "status": "operational" }
+    ],
+    "present_summary": "Operational underground Phase 1 station along Anna Salai with active trains running at -22m depth. Surface lanes around Nandanam Signal have active median barricading for Yellow Line D-walls and steel flyover portal erection.",
+    "present_facilities": ["Operational Blue Line Platforms", "MTC Feeder Bus Stop", "Traffic Diversion Zone"],
+    "future_status": "under_construction",
+    "future_lines": [
+      { "corridor": "Corridor 1 (Blue Line)", "shortLabel": "Line 1 Blue", "color": "#2563EB", "status": "operational" },
+      { "corridor": "Corridor 4 (Yellow Line)", "shortLabel": "Line 4 Yellow", "color": "#EAB308", "status": "under_construction" }
+    ],
+    "future_summary": "Becomes a major 4-layer interchange combining Blue Line (-22m), Yellow Line (-14m) via underground transfer subways, restored Anna Salai plaza (0m), and the 4-lane Teynampet–Saidapet elevated flyover (+8.5m).",
+    "future_target": "2027-Q1 (Flyover) / 2028-Q2 (Yellow Line)",
+    "interchanges": ["Corridor 1 ↔ Corridor 4 Paid Subway", "Teynampet–Saidapet Flyover"],
+    "hotspot_id": "nandanam-signal"
+  },
+  "central metro": {
+    "id": "central-metro",
+    "name": "Central Metro",
+    "coordinates": [80.2739, 13.0817],
+    "structural_type": "underground",
+    "depth_or_height": "-25.0m Two-Level Underground",
+    "present_status": "operational",
+    "present_lines": [
+      { "corridor": "Corridor 1 (Blue Line)", "shortLabel": "Line 1 Blue", "color": "#2563EB", "status": "operational" },
+      { "corridor": "Corridor 2 (Green Line)", "shortLabel": "Line 2 Green", "color": "#16A34A", "status": "operational" }
+    ],
+    "present_summary": "Chennai's primary underground transit hub linking Blue Line (Airport–Wimco Nagar) and Green Line (Central–St. Thomas Mount) directly beside Puratchi Thalaivar Dr. M.G.R. Central Railway Station.",
+    "present_facilities": ["Blue ↔ Green Cross-Platform Transfer", "Subway to Chennai Central Railway", "Park Town MRTS Link", "Central Square Plaza"],
+    "future_status": "operational",
+    "future_lines": [
+      { "corridor": "Corridor 1 (Blue Line)", "shortLabel": "Line 1 Blue", "color": "#2563EB", "status": "operational" },
+      { "corridor": "Corridor 2 (Green Line)", "shortLabel": "Line 2 Green", "color": "#16A34A", "status": "operational" }
+    ],
+    "future_summary": "Will absorb increased transfer ridership once Corridor 3 (Thousand Lights) and Corridor 4 (Egmore/Kodambakkam links) feed into the Phase 1 core, alongside completed Central Square multi-level parking.",
+    "future_target": "Operational (Central Square Hub Upgrading)",
+    "interchanges": ["Chennai Central Suburban & Long-Distance Rail", "Park Town MRTS", "MTC Bus Hub"]
+  },
+  "alandur": {
+    "id": "alandur",
+    "name": "Alandur",
+    "coordinates": [80.2015, 13.0043],
+    "structural_type": "multi-level",
+    "depth_or_height": "+11.5m / +18.0m Elevated Viaducts",
+    "present_status": "operational",
+    "present_lines": [
+      { "corridor": "Corridor 1 (Blue Line)", "shortLabel": "Line 1 Blue", "color": "#2563EB", "status": "operational" },
+      { "corridor": "Corridor 2 (Green Line)", "shortLabel": "Line 2 Green", "color": "#16A34A", "status": "operational" }
+    ],
+    "present_summary": "Chennai's busiest elevated interchange connecting Blue Line (Airport–Central) and Green Line (Koyambedu–St. Thomas Mount) right beside Kathipara Urban Square.",
+    "present_facilities": ["Two-Level Elevated Concourse", "Kathipara Urban Square Link", "Feeder Auto & Bus Bays"],
+    "future_status": "under_construction",
+    "future_lines": [
+      { "corridor": "Corridor 1 (Blue Line)", "shortLabel": "Line 1 Blue", "color": "#2563EB", "status": "operational" },
+      { "corridor": "Corridor 2 (Green Line)", "shortLabel": "Line 2 Green", "color": "#16A34A", "status": "operational" },
+      { "corridor": "Corridor 5 (Red Line)", "shortLabel": "Line 5 Red", "color": "#DC2626", "status": "under_construction" }
+    ],
+    "future_summary": "Upgrading into a rare triple-line elevated metro hub as Corridor 5 (Red Line) threads through Alandur on its orbital path between Madhavaram, Porur, and Sholinganallur.",
+    "future_target": "2028-Q1 (Corridor 5 Link)",
+    "interchanges": ["Blue ↔ Green ↔ Red Line Triple Metro Hub", "Kathipara Grade Separator"]
+  },
+  "vadapalani": {
+    "id": "vadapalani",
+    "name": "Vadapalani",
+    "coordinates": [80.2121, 13.0509],
+    "structural_type": "multi-level",
+    "depth_or_height": "+11.5m Green / +21.5m Yellow",
+    "present_status": "operational",
+    "present_lines": [
+      { "corridor": "Corridor 2 (Green Line)", "shortLabel": "Line 2 Green", "color": "#16A34A", "status": "operational" }
+    ],
+    "present_summary": "Operational elevated Green Line station above Jawaharlal Nehru Salai (100 Feet Road). High-level pier portals and steel concourse trusses for Corridor 4 are rising directly overhead.",
+    "present_facilities": ["Green Line Elevated Station", "100 Feet Road Skywalk", "Retail Mall Access"],
+    "future_status": "under_construction",
+    "future_lines": [
+      { "corridor": "Corridor 2 (Green Line)", "shortLabel": "Line 2 Green", "color": "#16A34A", "status": "operational" },
+      { "corridor": "Corridor 4 (Yellow Line)", "shortLabel": "Line 4 Yellow", "color": "#EAB308", "status": "under_construction" }
+    ],
+    "future_summary": "Adds a +21.5m perpendicular Yellow Line station connected by a paid-area foot-over-bridge, allowing seamless east–west (Lighthouse–Poonamallee) to north–south transfers.",
+    "future_target": "2027-Q2 (Yellow Line Elevated)",
+    "interchanges": ["Green ↔ Yellow Paid Concourse Skywalk", "100 Ft Rd Flyover"],
+    "hotspot_id": "vadapalani-junction"
+  },
+  "thirumayilai metro": {
+    "id": "thirumayilai-metro",
+    "name": "Thirumayilai Metro",
+    "coordinates": [80.2676, 13.0368],
+    "structural_type": "multi-level",
+    "depth_or_height": "-18.0m Yellow / -29.0m Purple / +6.5m MRTS",
+    "present_status": "under_construction",
+    "present_lines": [
+      { "corridor": "Indian Railways (MRTS)", "shortLabel": "MRTS Rail", "color": "#14B8A6", "status": "operational" }
+    ],
+    "present_summary": "Currently served by the operational Thirumayilai MRTS suburban station. Luz Church Road surface is under heavy diaphragm-wall construction for Chennai's deepest twin-corridor metro box.",
+    "present_facilities": ["Operational MRTS Suburban Station", "MTC Bus Corridor", "Active CMRL Construction Site"],
+    "future_status": "under_construction",
+    "future_lines": [
+      { "corridor": "Corridor 3 (Purple Line)", "shortLabel": "Line 3 Purple", "color": "#9333EA", "status": "under_construction" },
+      { "corridor": "Corridor 4 (Yellow Line)", "shortLabel": "Line 4 Yellow", "color": "#EAB308", "status": "under_construction" },
+      { "corridor": "GCC & MRTS Multi-Modal Hub", "shortLabel": "MRTS + GCC Hub", "color": "#14B8A6", "status": "under_construction" }
+    ],
+    "future_summary": "Becomes Mylapore's landmark 3-mode transit interchange stacking Yellow Line (-18m) over Purple Line (-29m), directly linked to Thirumayilai MRTS and a revitalized GCC bus/pedestrian plaza.",
+    "future_target": "2028-Q2",
+    "interchanges": ["Purple ↔ Yellow Deep Metro Interchange", "Thirumayilai MRTS", "GCC Multi-Modal Plaza"],
+    "hotspot_id": "thirumayilai-interchange"
+  },
+  "porur junction": {
+    "id": "porur-junction",
+    "name": "Porur Junction",
+    "coordinates": [80.1568, 13.0359],
+    "structural_type": "multi-level",
+    "depth_or_height": "+11.5m Yellow / +19.0m Red",
+    "present_status": "trials",
+    "present_lines": [
+      { "corridor": "Corridor 4 (Yellow Line)", "shortLabel": "Line 4 Yellow (Trials)", "color": "#EAB308", "status": "trials" }
+    ],
+    "present_summary": "Lower viaduct deck (+11.5m) is hosting active Yellow Line train oscillation and signalling trials from Poonamallee Depot, while upper deck finishing continues for Corridor 5.",
+    "present_facilities": ["Porur Grade Separator Flyover", "Trial Viaduct Deck", "MTC Bus Junction"],
+    "future_status": "trials",
+    "future_lines": [
+      { "corridor": "Corridor 4 (Yellow Line)", "shortLabel": "Line 4 Yellow", "color": "#EAB308", "status": "trials" },
+      { "corridor": "Corridor 5 (Red Line)", "shortLabel": "Line 5 Red", "color": "#DC2626", "status": "under_construction" }
+    ],
+    "future_summary": "First double-decker metro station in Phase 2, offering same-footprint vertical interchange between east–west Yellow Line trains and north–south orbital Red Line trains.",
+    "future_target": "2026-Q4 (Yellow) / 2028-Q1 (Red)",
+    "interchanges": ["Yellow ↔ Red Double-Decker Station", "Porur 4-Arm Flyover"],
+    "hotspot_id": "porur-junction"
+  },
+  "poonamallee bypass": {
+    "id": "poonamallee-bypass",
+    "name": "Poonamallee Bypass",
+    "coordinates": [80.0819, 13.0480],
+    "structural_type": "elevated",
+    "depth_or_height": "+12.0m Elevated Terminal + Depot",
+    "present_status": "trials",
+    "present_lines": [
+      { "corridor": "Corridor 4 (Yellow Line)", "shortLabel": "Line 4 Yellow (Trials)", "color": "#EAB308", "status": "trials" }
+    ],
+    "present_summary": "Western terminus of Corridor 4 next to the newly commissioned Poonamallee Maintenance & Stabling Depot. Active driverless 3-coach trainsets depart here for priority-section trials.",
+    "present_facilities": ["Poonamallee Metro Depot", "Viaduct Test Track", "NH-48 Outer Ring Access"],
+    "future_status": "trials",
+    "future_lines": [
+      { "corridor": "Corridor 4 (Yellow Line)", "shortLabel": "Line 4 Yellow", "color": "#EAB308", "status": "trials" }
+    ],
+    "future_summary": "Slated to be among the earliest Phase 2 stations opened for public revenue service, anchored with park-and-ride bays and potential western extension toward Parandur.",
+    "future_target": "2026-Q4",
+    "interchanges": ["Poonamallee Depot", "NH-48 / Outer Ring Road Feeder"]
+  },
+  "thousand lights": {
+    "id": "thousand-lights",
+    "name": "Thousand Lights",
+    "coordinates": [80.2588, 13.0585],
+    "structural_type": "multi-level",
+    "depth_or_height": "-19.0m Blue / -26.0m Purple",
+    "present_status": "operational",
+    "present_lines": [
+      { "corridor": "Corridor 1 (Blue Line)", "shortLabel": "Line 1 Blue", "color": "#2563EB", "status": "operational" }
+    ],
+    "present_summary": "Operational underground Blue Line station on Anna Salai near Gemini Circle. Adjacent diaphragm-wall boxes for Corridor 3 Purple Line are sealed at concourse level.",
+    "present_facilities": ["Blue Line Underground Station", "Anna Salai Pedestrian Subways"],
+    "future_status": "under_construction",
+    "future_lines": [
+      { "corridor": "Corridor 1 (Blue Line)", "shortLabel": "Line 1 Blue", "color": "#2563EB", "status": "operational" },
+      { "corridor": "Corridor 3 (Purple Line)", "shortLabel": "Line 3 Purple", "color": "#9333EA", "status": "under_construction" }
+    ],
+    "future_summary": "Transforms into the key central interchange linking Phase 1 Blue Line commuters directly to the Phase 2 Purple Line serving Perambur, Royapettah, Adyar, and OMR IT Park.",
+    "future_target": "2028-Q1",
+    "interchanges": ["Blue ↔ Purple Underground Transfer"]
+  },
+  "kilpauk": {
+    "id": "kilpauk",
+    "name": "Kilpauk",
+    "coordinates": [80.2426, 13.0776],
+    "structural_type": "underground",
+    "depth_or_height": "-18.0m Green / -24.0m Purple",
+    "present_status": "operational",
+    "present_lines": [
+      { "corridor": "Corridor 2 (Green Line)", "shortLabel": "Line 2 Green", "color": "#16A34A", "status": "operational" }
+    ],
+    "present_summary": "Operational underground Green Line station along Poonamallee High Road serving Kilpauk Medical College Hospital. Corridor 3 underground works intersect nearby.",
+    "present_facilities": ["Green Line Underground Station", "Kilpauk Medical College Access"],
+    "future_status": "under_construction",
+    "future_lines": [
+      { "corridor": "Corridor 2 (Green Line)", "shortLabel": "Line 2 Green", "color": "#16A34A", "status": "operational" },
+      { "corridor": "Corridor 3 (Purple Line)", "shortLabel": "Line 3 Purple", "color": "#9333EA", "status": "under_construction" }
+    ],
+    "future_summary": "Provides a north–central interchange between Green Line (Central–Koyambedu) and Purple Line (Madhavaram–SIPCOT).",
+    "future_target": "2028-Q1",
+    "interchanges": ["Green ↔ Purple Underground Transfer"]
+  },
+  "koyambedu": {
+    "id": "koyambedu",
+    "name": "Koyambedu",
+    "coordinates": [80.1948, 13.0734],
+    "structural_type": "elevated",
+    "depth_or_height": "+12.0m Elevated Junction",
+    "present_status": "operational",
+    "present_lines": [
+      { "corridor": "Corridor 2 (Green Line)", "shortLabel": "Line 2 Green", "color": "#16A34A", "status": "operational" }
+    ],
+    "present_summary": "Major operational elevated Green Line station adjacent to Koyambedu Metro Depot and CMBT wholesale market.",
+    "present_facilities": ["Green Line Elevated Station", "Koyambedu Depot", "CMBT Market Access"],
+    "future_status": "under_construction",
+    "future_lines": [
+      { "corridor": "Corridor 2 (Green Line)", "shortLabel": "Line 2 Green", "color": "#16A34A", "status": "operational" },
+      { "corridor": "Corridor 5 (Red Line)", "shortLabel": "Line 5 Red", "color": "#DC2626", "status": "under_construction" },
+      { "corridor": "Corridor 6 (Planned)", "shortLabel": "Line 6 Planned", "color": "#06B6D4", "status": "planned" }
+    ],
+    "future_summary": "Converging point for Corridor 5 (Red Line) orbital viaduct and proposed Corridor 6 (Koyambedu–Avadi–Pattabiram), turning Koyambedu into West Chennai's primary transit nexus.",
+    "future_target": "2028-Q1 (Red Line) / 2031 (Line 6)",
+    "interchanges": ["Green ↔ Red ↔ Proposed Line 6", "CMBT Intercity Bus Hub"]
+  },
+  "thirumangalam junction": {
+    "id": "thirumangalam",
+    "name": "Thirumangalam",
+    "coordinates": [80.1988, 13.0876],
+    "structural_type": "multi-level",
+    "depth_or_height": "-18.0m Green / +12.5m Red",
+    "present_status": "operational",
+    "present_lines": [
+      { "corridor": "Corridor 2 (Green Line)", "shortLabel": "Line 2 Green", "color": "#16A34A", "status": "operational" }
+    ],
+    "present_summary": "Operational underground Green Line station in Anna Nagar West, with elevated Corridor 5 Red Line viaduct piers rising along Inner Ring Road.",
+    "present_facilities": ["Green Line Underground Station", "Anna Nagar Feeder Bus Bays"],
+    "future_status": "under_construction",
+    "future_lines": [
+      { "corridor": "Corridor 2 (Green Line)", "shortLabel": "Line 2 Green", "color": "#16A34A", "status": "operational" },
+      { "corridor": "Corridor 5 (Red Line)", "shortLabel": "Line 5 Red", "color": "#DC2626", "status": "under_construction" }
+    ],
+    "future_summary": "Vertical interchange pairing the underground Green Line with the elevated Corridor 5 Red Line heading north to Retteri/Madhavaram and south to Koyambedu/Porur.",
+    "future_target": "2028-Q1",
+    "interchanges": ["Green (Underground) ↔ Red (Elevated) Transfer"]
+  },
+  "madhavaram milk colony": {
+    "id": "madhavaram-milk-colony",
+    "name": "Madhavaram Milk Colony",
+    "coordinates": [80.2414, 13.1497],
+    "structural_type": "multi-level",
+    "depth_or_height": "-16.0m Purple / +12.0m Red",
+    "present_status": "under_construction",
+    "present_lines": [],
+    "present_summary": "Under active construction as the northern Phase 2 hub adjacent to Madhavaram Metro Depot, serving as TBM launch shaft and Red Line viaduct origin.",
+    "present_facilities": ["Active TBM Launch & Depot Site", "Madhavaram Bus Terminal Proximity"],
+    "future_status": "under_construction",
+    "future_lines": [
+      { "corridor": "Corridor 3 (Purple Line)", "shortLabel": "Line 3 Purple", "color": "#9333EA", "status": "under_construction" },
+      { "corridor": "Corridor 5 (Red Line)", "shortLabel": "Line 5 Red", "color": "#DC2626", "status": "under_construction" }
+    ],
+    "future_summary": "Northern dual-corridor terminal connecting the OMR-bound Purple Line and the orbital Red Line, anchored by Madhavaram Depot and Mofussil Bus Terminus.",
+    "future_target": "2027-Q4",
+    "interchanges": ["Purple ↔ Red Northern Terminal", "Madhavaram Mofussil Bus Terminus"]
+  },
+  "sholinganallur metro": {
+    "id": "sholinganallur-metro",
+    "name": "Sholinganallur Metro",
+    "coordinates": [80.2280, 12.9010],
+    "structural_type": "elevated",
+    "depth_or_height": "+13.5m Dual-Corridor Elevated",
+    "present_status": "under_construction",
+    "present_lines": [],
+    "present_summary": "Elevated viaduct U-girders recently launched across Sholinganallur OMR junction; station pier arms and concourse slabs in progress.",
+    "present_facilities": ["Active OMR Viaduct Works", "IT Corridor Bus Junction"],
+    "future_status": "under_construction",
+    "future_lines": [
+      { "corridor": "Corridor 3 (Purple Line)", "shortLabel": "Line 3 Purple", "color": "#9333EA", "status": "under_construction" },
+      { "corridor": "Corridor 5 (Red Line)", "shortLabel": "Line 5 Red", "color": "#DC2626", "status": "under_construction" }
+    ],
+    "future_summary": "Southern IT-corridor super-interchange linking Purple Line (Madhavaram–SIPCOT Siruseri) with Red Line (Madhavaram–Porur–Medavakkam–Sholinganallur).",
+    "future_target": "2027-Q3",
+    "interchanges": ["Purple ↔ Red OMR Interchange"]
+  },
+  "st. thomas mount metro": {
+    "id": "st-thomas-mount",
+    "name": "St. Thomas Mount Metro",
+    "coordinates": [80.1984, 12.9950],
+    "structural_type": "multi-level",
+    "depth_or_height": "+14.0m Elevated Multi-Modal Terminal",
+    "present_status": "operational",
+    "present_lines": [
+      { "corridor": "Corridor 2 (Green Line)", "shortLabel": "Line 2 Green", "color": "#16A34A", "status": "operational" }
+    ],
+    "present_summary": "Operational southern terminus of Green Line integrated alongside St. Thomas Mount Suburban Railway station and upcoming MRTS extension.",
+    "present_facilities": ["Green Line Elevated Terminal", "Suburban Rail Link", "Parking Plaza"],
+    "future_status": "under_construction",
+    "future_lines": [
+      { "corridor": "Corridor 2 (Green Line)", "shortLabel": "Line 2 Green", "color": "#16A34A", "status": "operational" },
+      { "corridor": "Corridor 5 (Red Line)", "shortLabel": "Line 5 Red", "color": "#DC2626", "status": "under_construction" },
+      { "corridor": "Indian Railways (MRTS)", "shortLabel": "MRTS Extension", "color": "#14B8A6", "status": "under_construction" }
+    ],
+    "future_summary": "Consolidates Metro Green Line, Metro Red Line, Suburban EMUs, and the Velachery–St. Thomas Mount MRTS link into South Chennai's four-system hub.",
+    "future_target": "2027-Q2 (MRTS) / 2028-Q1 (Red Line)",
+    "interchanges": ["Green ↔ Red Metro", "Suburban Rail", "MRTS Terminal"]
+  },
+  "lighthouse metro": {
+    "id": "lighthouse-metro",
+    "name": "Lighthouse Metro",
+    "coordinates": [80.2800, 13.0438],
+    "structural_type": "underground",
+    "depth_or_height": "-16.5m Underground Coastal Terminus",
+    "present_status": "under_construction",
+    "present_lines": [],
+    "present_summary": "Underground diaphragm-wall station box construction near Marina Beach / Kamarajar Salai, serving as the eastern TBM launch and turnaround end of Corridor 4.",
+    "present_facilities": ["Active Underground Box Site", "Marina Beach Coastal Corridor"],
+    "future_status": "under_construction",
+    "future_lines": [
+      { "corridor": "Corridor 4 (Yellow Line)", "shortLabel": "Line 4 Yellow", "color": "#EAB308", "status": "under_construction" }
+    ],
+    "future_summary": "Eastern coastal terminus of Yellow Line giving Marina Beach, Mylapore, and Santhome direct 40-minute rapid transit to Porur and Poonamallee.",
+    "future_target": "2028-Q2",
+    "interchanges": ["Marina Beach Feeder Plaza"]
+  }
+}

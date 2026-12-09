@@ -1,0 +1,185 @@
+[
+  {
+    "id": "nandanam-signal",
+    "name": "Nandanam Signal Multi-Layer Interchange",
+    "coordinates": [
+      80.2396,
+      13.0319
+    ],
+    "summary": "Three independent vertical infrastructure layers intersecting along Anna Salai, requiring specialized steel portal frames above existing metro tunnels.",
+    "agencies_involved": [
+      "TN State Highways",
+      "CMRL (Corridor 4)",
+      "CMRL (Corridor 1)"
+    ],
+    "layers": [
+      {
+        "level": "+8.5m (Elevated)",
+        "agency": "TN State Highways",
+        "title": "Teynampet–Saidapet 4-Lane Flyover",
+        "status": "Under Construction (Target: Mar 2027)",
+        "engineering_note": "Uses 41 two-legged steel portal frames straddling the road with shallow 7m foundations to avoid loading the Phase 1 Metro tunnel roof directly underneath."
+      },
+      {
+        "level": "0.0m (Surface)",
+        "agency": "Greater Chennai Traffic Police / GCC",
+        "title": "Anna Salai Arterial Carriageway & Utility Corridor",
+        "status": "Active Traffic Diversion",
+        "engineering_note": "Central median barricaded for D-wall diaphragm rigs and stormwater duct relocation."
+      },
+      {
+        "level": "-14.0m (Shallow Underground)",
+        "agency": "CMRL Phase 2 (Yellow Line)",
+        "title": "Nandanam Corridor 4 Station Box",
+        "status": "Under Construction (Target: 2028)",
+        "engineering_note": "Cut-and-cover concourse built adjacent to the existing station with underground pedestrian interchange subways."
+      },
+      {
+        "level": "-22.0m (Deep Underground)",
+        "agency": "CMRL Phase 1 (Blue Line)",
+        "title": "Operational Nandanam Metro Station & Twin Tunnels",
+        "status": "Operational (Since 2018)",
+        "engineering_note": "Active passenger trains running continuously beneath ongoing flyover piling and Yellow Line excavation."
+      }
+    ],
+    "visuals": {
+      "before_image": "/renders/nandanam/current.webp",
+      "before_caption": "Anna Salai barricading & steel portal erection (2026)",
+      "after_image": "/renders/nandanam/render.webp",
+      "after_caption": "Proposed 4-lane elevated flyover & Yellow Line entry plaza"
+    }
+  },
+  {
+    "id": "vadapalani-junction",
+    "name": "Vadapalani Elevated Cross-Over Hub",
+    "coordinates": [
+      80.2121,
+      13.0509
+    ],
+    "summary": "Perpendicular two-level viaduct crossing where the new Corridor 4 Yellow Line sweeps above the operational Corridor 2 Green Line station and Arcot Road flyover traffic.",
+    "agencies_involved": [
+      "CMRL (Corridor 4)",
+      "CMRL (Corridor 2)",
+      "TN State Highways"
+    ],
+    "layers": [
+      {
+        "level": "+21.5m (Upper Viaduct)",
+        "agency": "CMRL Phase 2 (Yellow Line)",
+        "title": "Corridor 4 High-Level Viaduct & Station",
+        "status": "Under Construction (Target: 2027)",
+        "engineering_note": "Long-span steel composite girder erected 21.5m above Arcot Road to clear the existing Green Line station roof."
+      },
+      {
+        "level": "+11.5m (Mid Viaduct)",
+        "agency": "CMRL Phase 1 (Green Line)",
+        "title": "Operational Vadapalani Metro Station",
+        "status": "Operational (Since 2015)",
+        "engineering_note": "Linked via paid concourse foot-over-bridge directly to the new Yellow Line concourse."
+      },
+      {
+        "level": "+5.5m (Road Flyover)",
+        "agency": "TN State Highways",
+        "title": "100 Feet Road (Jawaharlal Nehru Salai) Grade Separator",
+        "status": "Operational",
+        "engineering_note": "Carries north–south arterial traffic beneath the perpendicular metro viaducts."
+      },
+      {
+        "level": "0.0m (Surface)",
+        "agency": "GCC / Chennai Traffic Police",
+        "title": "Arcot Road & 100 Feet Road Signalized Plaza",
+        "status": "Active Lane Channelization",
+        "engineering_note": "Temporary pedestrian skywalk and bus-bay shifting during Yellow Line concourse finishing."
+      }
+    ]
+  },
+  {
+    "id": "thirumayilai-interchange",
+    "name": "Thirumayilai Deep Triple-Mode Interchange",
+    "coordinates": [
+      80.2676,
+      13.0368
+    ],
+    "summary": "Chennai's deepest and most complex multi-modal station box, stacking Corridor 3 and Corridor 4 underground platforms beneath Luz Church Road and linking to MRTS suburban rail.",
+    "agencies_involved": [
+      "CMRL (Corridor 3)",
+      "CMRL (Corridor 4)",
+      "Indian Railways (MRTS)",
+      "GCC"
+    ],
+    "layers": [
+      {
+        "level": "+6.5m (Elevated Rail)",
+        "agency": "Indian Railways (Southern Railway)",
+        "title": "Thirumayilai MRTS Elevated Viaduct",
+        "status": "Operational",
+        "engineering_note": "Connected via an integrated GCC skywalk and underground subway into the CMRL concourse."
+      },
+      {
+        "level": "0.0m (Surface)",
+        "agency": "Greater Chennai Corporation (GCC)",
+        "title": "Luz Church Road / Buckingham Canal Urban Plaza",
+        "status": "Under Construction",
+        "engineering_note": "Multi-modal MTC bus bay, stormwater box culvert, and heritage-compatible pedestrian plaza."
+      },
+      {
+        "level": "-18.0m (Mid Underground)",
+        "agency": "CMRL Phase 2 (Yellow Line)",
+        "title": "Corridor 4 East–West Platforms",
+        "status": "Under Construction (Target: 2028)",
+        "engineering_note": "Stacked twin-level diaphragm-wall box built within tight urban right-of-way."
+      },
+      {
+        "level": "-29.0m (Deep Underground)",
+        "agency": "CMRL Phase 2 (Purple Line)",
+        "title": "Corridor 3 North–South Deep Platforms",
+        "status": "Under Construction (Target: 2028)",
+        "engineering_note": "Deepest metro station level in Chennai, engineered with high-capacity transfer escalators."
+      }
+    ]
+  },
+  {
+    "id": "porur-junction",
+    "name": "Porur Double-Decker & Trial Viaduct Node",
+    "coordinates": [
+      80.1568,
+      13.0359
+    ],
+    "summary": "Shared four-track double-decker viaduct corridor where Corridor 4 (Yellow) and Corridor 5 (Red) stack vertically above Mount–Poonamallee High Road.",
+    "agencies_involved": [
+      "CMRL (Corridor 4)",
+      "CMRL (Corridor 5)",
+      "TN State Highways"
+    ],
+    "layers": [
+      {
+        "level": "+19.0m (Upper Deck)",
+        "agency": "CMRL Phase 2 (Red Line)",
+        "title": "Corridor 5 Orbital Viaduct Track",
+        "status": "Under Construction (Target: 2028)",
+        "engineering_note": "Cantilevered upper deck sharing single massive portal piers along Mount–Poonamallee Road."
+      },
+      {
+        "level": "+11.5m (Lower Deck)",
+        "agency": "CMRL Phase 2 (Yellow Line)",
+        "title": "Corridor 4 Priority Viaduct (Trials Active)",
+        "status": "Testing & Trials (Target: Late 2026)",
+        "engineering_note": "Active train oscillation and signalling trials running from Poonamallee Depot to Porur Junction."
+      },
+      {
+        "level": "+5.5m (Road Flyover)",
+        "agency": "TN State Highways",
+        "title": "Porur 4-Arm Grade Separator",
+        "status": "Operational",
+        "engineering_note": "Existing arterial flyover threaded cleanly between the metro portal pier legs."
+      },
+      {
+        "level": "0.0m (Surface)",
+        "agency": "GCC / Traffic Police",
+        "title": "Arcot Road – Mount Poonamallee Junction",
+        "status": "Active Traffic Management",
+        "engineering_note": "Surface feeder bus integration and station entry/exit stair cores."
+      }
+    ]
+  }
+]

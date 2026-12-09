@@ -1,0 +1,410 @@
+{
+  "C4-UG-01": {
+    "package_id": "C4-UG-01",
+    "name": "Lighthouse to Boat Club (Underground)",
+    "corridor": "Corridor 4 (Yellow Line)",
+    "agency": "CMRL",
+    "contractor": "ITD Cementation India Ltd",
+    "length_km": 4.5,
+    "stations": [
+      "Lighthouse",
+      "Kutchery Road",
+      "Thirumayilai",
+      "Alwarpet",
+      "Bharathidasan Road",
+      "Boat Club"
+    ],
+    "progress": {
+      "overall_pct": 54,
+      "civil_pct": 62,
+      "tunneling_pct": 70,
+      "systems_pct": 18
+    },
+    "target_completion": "2028-Q2",
+    "latest_milestone": {
+      "date": "2026-11-18",
+      "summary": "TBM breakthrough achieved at Boat Club shaft; station box D-wall works 85% complete."
+    },
+    "source_url": "https://chennaimetrorail.org"
+  },
+  "C4-UG-02": {
+    "package_id": "C4-UG-02",
+    "name": "Boat Club to Kodambakkam Flyover (Underground)",
+    "corridor": "Corridor 4 (Yellow Line)",
+    "agency": "CMRL",
+    "contractor": "ITD Cementation India Ltd",
+    "length_km": 5.5,
+    "stations": [
+      "Boat Club",
+      "Nandanam",
+      "Panagal Park",
+      "Kodambakkam"
+    ],
+    "progress": {
+      "overall_pct": 49,
+      "civil_pct": 56,
+      "tunneling_pct": 61,
+      "systems_pct": 15
+    },
+    "target_completion": "2028-Q2",
+    "latest_milestone": {
+      "date": "2026-11-25",
+      "summary": "Nandanam Yellow Line concourse excavation and utility relocation ongoing beneath Anna Salai."
+    },
+    "source_url": "https://chennaimetrorail.org"
+  },
+  "C4-ECV-01": {
+    "package_id": "C4-ECV-01",
+    "name": "Poonamallee Bypass to Kodambakkam Powerhouse (Elevated)",
+    "corridor": "Corridor 4 (Yellow Line)",
+    "agency": "CMRL",
+    "contractor": "Hindustan Construction Co. / KEC International",
+    "length_km": 16.1,
+    "stations": [
+      "Poonamallee Bypass",
+      "Poonamallee",
+      "Karayanchavadi",
+      "Kumananchavadi",
+      "Kattupakkam",
+      "Iyappanthangal",
+      "Porur Bypass",
+      "Porur Junction",
+      "Alapakkam",
+      "Karambakkam",
+      "Valasaravakkam",
+      "Alwarthirunagar",
+      "Saligramam",
+      "Vadapalani",
+      "Kodambakkam Powerhouse"
+    ],
+    "progress": {
+      "overall_pct": 88,
+      "civil_pct": 95,
+      "tunneling_pct": 0,
+      "systems_pct": 74
+    },
+    "target_completion": "2027-Q2 (6 Intermediate Stops)",
+    "latest_milestone": {
+      "date": "2026-12-03",
+      "summary": "14.64 km Poonamallee–Vadapalani viaduct inaugurated; 6 intermediate stops (Alapakkam–Saligramam) finish civil works early 2027 ahead of mid-2027 UTO/CMRS launch."
+    },
+    "source_url": "https://chennaimetrorail.org"
+  },
+  "SH-ANNA-FLYOVER": {
+    "package_id": "SH-ANNA-FLYOVER",
+    "name": "Teynampet to Saidapet 4-Lane Elevated Corridor",
+    "corridor": "Anna Salai Arterial Flyover",
+    "agency": "TN_HIGHWAYS",
+    "contractor": "State Highways Special Projects",
+    "length_km": 3.2,
+    "stations": [],
+    "progress": {
+      "overall_pct": 68,
+      "civil_pct": 74,
+      "tunneling_pct": 0,
+      "systems_pct": 40
+    },
+    "target_completion": "2027-Q1",
+    "latest_milestone": {
+      "date": "2026-12-01",
+      "summary": "Erection of two-legged steel portal frames underway across Nandanam and Teynampet underground station boxes."
+    },
+    "source_url": "https://tnhighways.tn.gov.in"
+  },
+  "GCC-THIRUMAYILAI-HUB": {
+    "package_id": "GCC-THIRUMAYILAI-HUB",
+    "name": "Thirumayilai Multi-Modal Interchange Plaza & Skywalk",
+    "corridor": "GCC & MRTS Multi-Modal Hub",
+    "agency": "GCC",
+    "contractor": "Greater Chennai Corporation Special Projects",
+    "length_km": 0.6,
+    "stations": [
+      "Thirumayilai Metro",
+      "Thirumayilai MRTS"
+    ],
+    "progress": {
+      "overall_pct": 34,
+      "civil_pct": 42,
+      "tunneling_pct": 0,
+      "systems_pct": 12
+    },
+    "target_completion": "2028-Q3",
+    "latest_milestone": {
+      "date": "2026-11-12",
+      "summary": "Subsurface utility diversion and MTC bus-bay apron realignment started along Luz Church Road."
+    },
+    "source_url": "https://chennaicorporation.gov.in"
+  },
+  "C3-UG-01": {
+    "package_id": "C3-UG-01",
+    "name": "Madhavaram Milk Colony to Taramani (Underground)",
+    "corridor": "Corridor 3 (Purple Line)",
+    "agency": "CMRL",
+    "contractor": "Tata Projects / Larsen & Toubro",
+    "length_km": 26.7,
+    "stations": [
+      "Madhavaram Milk Colony",
+      "Thapalpetti",
+      "Murari Hospital",
+      "Moolakadai",
+      "Sembiyam",
+      "Perambur Market",
+      "Perambur",
+      "Ayanavaram",
+      "Otteri",
+      "Pattalam",
+      "Perambur Barracks Road",
+      "Purasaiwakkam",
+      "Kellys",
+      "Kilpauk",
+      "Chetpet",
+      "Sterling Road",
+      "Nungambakkam",
+      "Anna Flyover (Gemini)",
+      "Thousand Lights",
+      "Royapettah",
+      "Dr. Radhakrishnan Salai",
+      "Thirumayilai",
+      "Mandaiveli",
+      "Greenways Road",
+      "Adyar Junction",
+      "Adyar Depot",
+      "Indira Nagar",
+      "Thiruvanmiyur",
+      "Taramani"
+    ],
+    "progress": {
+      "overall_pct": 52,
+      "civil_pct": 58,
+      "tunneling_pct": 64,
+      "systems_pct": 21
+    },
+    "target_completion": "2028-Q1",
+    "latest_milestone": {
+      "date": "2026-11-30",
+      "summary": "TBM Siruvani achieved CMRL's 30th Phase 2 breakthrough at Thousand Lights (888.2m drive from Royapettah GH); TBMs Kaveri and Adyar hit Kilpauk and RK Salai."
+    },
+    "source_url": "https://chennaimetrorail.org"
+  },
+  "C3-ECV-01": {
+    "package_id": "C3-ECV-01",
+    "name": "Nehru Nagar to SIPCOT 2 Siruseri (Elevated OMR)",
+    "corridor": "Corridor 3 (Purple Line)",
+    "agency": "CMRL",
+    "contractor": "Larsen & Toubro Heavy Civil Infrastructure",
+    "length_km": 19.1,
+    "stations": [
+      "Nehru Nagar",
+      "Kandanchavadi",
+      "Perungudi",
+      "Thoraipakkam",
+      "Mettukuppam",
+      "PTC Colony",
+      "Okkiyampet",
+      "Karapakkam",
+      "Okkiyam Thoraipakkam",
+      "Sholinganallur",
+      "Sholinganallur Lake I",
+      "Sholinganallur Lake II",
+      "Semmencheri I",
+      "Semmencheri II",
+      "Gandhi Nagar (OMR)",
+      "Navalur",
+      "Siruseri",
+      "SIPCOT 1",
+      "SIPCOT 2"
+    ],
+    "progress": {
+      "overall_pct": 71,
+      "civil_pct": 82,
+      "tunneling_pct": 0,
+      "systems_pct": 44
+    },
+    "target_completion": "2027-Q3",
+    "latest_milestone": {
+      "date": "2026-11-22",
+      "summary": "U-girder launching completed across Sholinganallur junction; OHE mast erection progressing along OMR."
+    },
+    "source_url": "https://chennaimetrorail.org"
+  },
+  "C5-ECV-01": {
+    "package_id": "C5-ECV-01",
+    "name": "Madhavaram to Sholinganallur (Orbital Corridor 5)",
+    "corridor": "Corridor 5 (Red Line)",
+    "agency": "CMRL",
+    "contractor": "Larsen & Toubro / Afcons Infrastructure",
+    "length_km": 47.0,
+    "stations": [
+      "Madhavaram Milk Colony",
+      "Madhavaram Depot",
+      "Assissi Nagar",
+      "Manjampakkam",
+      "Velmurugan Nagar",
+      "Madhavaram Bus Terminal",
+      "Shastri Nagar",
+      "Retteri Junction",
+      "Kolathur",
+      "Srinivasa Nagar",
+      "Villivakkam",
+      "Anna Nagar West",
+      "Thirumangalam",
+      "Anna Nagar KV",
+      "Koyambedu",
+      "Koyambedu Market",
+      "Natesan Nagar",
+      "Virugambakkam North",
+      "Alwarthirunagar",
+      "Valasaravakkam",
+      "Karambakkam",
+      "Alapakkam",
+      "Porur Junction",
+      "Mugalivakkam",
+      "Ramapuram",
+      "Manapakkam",
+      "Chennai Trade Centre",
+      "Butt Road",
+      "Alandur",
+      "St. Thomas Mount",
+      "Adambakkam",
+      "Vanuvampet",
+      "Ullagaram",
+      "Madipakkam",
+      "Kilkattalai",
+      "Echangadu",
+      "Kovilambakkam",
+      "Vellakkal",
+      "Medavakkam Koot Road",
+      "Medavakkam Junction",
+      "Perumbakkam",
+      "Global Hospital",
+      "Elcot Park",
+      "Sholinganallur"
+    ],
+    "progress": {
+      "overall_pct": 58,
+      "civil_pct": 66,
+      "tunneling_pct": 42,
+      "systems_pct": 28
+    },
+    "target_completion": "2028-Q1",
+    "latest_milestone": {
+      "date": "2026-11-30",
+      "summary": "TBM Kurinji completed 1.08 km Kolathur–Srinivasa Nagar drive; double-decker pier caps finished between Porur and Alwarthirunagar."
+    },
+    "source_url": "https://chennaimetrorail.org"
+  },
+  "C1-OP-01": {
+    "package_id": "C1-OP-01",
+    "name": "Wimco Nagar Depot to Chennai Airport",
+    "corridor": "Corridor 1 (Blue Line)",
+    "agency": "CMRL",
+    "contractor": "CMRL Phase 1 & Phase 1 Extension",
+    "length_km": 32.1,
+    "stations": [
+      "Wimco Nagar Depot",
+      "Wimco Nagar",
+      "Thiruvottriyur",
+      "Thiruvottriyur Theradi",
+      "Kaladipet",
+      "Tollgate",
+      "New Washermanpet",
+      "Tondiarpet",
+      "Sir Theagaraya College",
+      "Washermanpet",
+      "Mannadi",
+      "High Court",
+      "Central Metro",
+      "Government Estate",
+      "LIC",
+      "Thousand Lights",
+      "AG-DMS",
+      "Teynampet",
+      "Nandanam",
+      "Saidapet",
+      "Little Mount",
+      "Guindy",
+      "Alandur",
+      "Nanganallur Road",
+      "Meenambakkam",
+      "Chennai International Airport"
+    ],
+    "progress": {
+      "overall_pct": 100,
+      "civil_pct": 100,
+      "tunneling_pct": 100,
+      "systems_pct": 100
+    },
+    "target_completion": "Operational (2018–2021)",
+    "latest_milestone": {
+      "date": "2021-02-14",
+      "summary": "Full Corridor 1 revenue service operating with 5-minute peak headways beneath Anna Salai."
+    },
+    "source_url": "https://chennaimetrorail.org"
+  },
+  "C2-OP-01": {
+    "package_id": "C2-OP-01",
+    "name": "Chennai Central to St. Thomas Mount",
+    "corridor": "Corridor 2 (Green Line)",
+    "agency": "CMRL",
+    "contractor": "CMRL Phase 1",
+    "length_km": 22.0,
+    "stations": [
+      "Central Metro",
+      "Egmore",
+      "Nehru Park",
+      "Kilpauk",
+      "Pachaiyappa's College",
+      "Shenoy Nagar",
+      "Anna Nagar East",
+      "Anna Nagar Tower",
+      "Thirumangalam",
+      "Koyambedu",
+      "CMBT",
+      "Arumbakkam",
+      "Vadapalani",
+      "Ashok Nagar",
+      "Ekkattuthangal",
+      "Alandur",
+      "St. Thomas Mount Metro"
+    ],
+    "progress": {
+      "overall_pct": 100,
+      "civil_pct": 100,
+      "tunneling_pct": 100,
+      "systems_pct": 100
+    },
+    "target_completion": "Operational (2015–2018)",
+    "latest_milestone": {
+      "date": "2018-05-25",
+      "summary": "Revenue operations active; Vadapalani and Alandur stations integrating with Phase 2 elevated lines."
+    },
+    "source_url": "https://chennaimetrorail.org"
+  },
+  "C6-PL-01": {
+    "package_id": "C6-PL-01",
+    "name": "Koyambedu to Pattabiram (Western Extension)",
+    "corridor": "Corridor 6 (Planned)",
+    "agency": "CMRL",
+    "contractor": "DPR Stage (TN Govt Review)",
+    "length_km": 21.7,
+    "stations": [
+      "Koyambedu",
+      "Padi",
+      "Ambattur",
+      "Avadi",
+      "Pattabiram"
+    ],
+    "progress": {
+      "overall_pct": 8,
+      "civil_pct": 0,
+      "tunneling_pct": 0,
+      "systems_pct": 0
+    },
+    "target_completion": "2031-Q4 (Proposed)",
+    "latest_milestone": {
+      "date": "2026-10-15",
+      "summary": "Detailed Project Report (DPR) submitted for elevated alignment along MTH Road."
+    },
+    "source_url": "https://chennaimetrorail.org"
+  }
+}

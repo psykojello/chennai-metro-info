@@ -1,0 +1,4 @@
+# Uses Python standard library (urllib, json) for Overpass API.
+# Optional packages for CMRL news scraping:
+requests>=2.31.0
+beautifulsoup4>=4.12.0
