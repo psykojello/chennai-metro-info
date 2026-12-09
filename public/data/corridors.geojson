@@ -18316,6 +18316,27 @@
         "status": "under_construction",
         "color": "#14B8A6"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2000005,
+          13.085311
+        ]
+      },
+      "properties": {
+        "osm_id": "cmrl/thirumangalam-green",
+        "package_id": "C2-OP-01",
+        "feature_type": "station",
+        "name": "Thirumangalam",
+        "corridor": "Corridor 2 (Green Line)",
+        "agency": "CMRL",
+        "alignment_type": "underground",
+        "status": "operational",
+        "color": "#16A34A"
+      }
     }
   ]
 }

@@ -462,14 +462,11 @@ def fetch_and_convert(output_path: str = "public/data/corridors.geojson"):
 
     # Build Point features for OSM stations
     line_features = [f for f in features if f["geometry"]["type"] == "LineString"]
-    seen_stations: list[tuple[str, float, float]] = []
+    seen_stations: list[tuple[str, str, float, float]] = []
     for st in station_nodes:
         tags = st.get("tags", {})
         st_name = tags.get("name:en") or tags.get("name") or "Metro Station"
         norm = st_name.lower().replace(" metro", "").replace(" junction", "").strip()
-        if any(s_norm == norm and haversine_m(st["lon"], st["lat"], slon, slat) < 600 for s_norm, slon, slat in seen_stations):
-            continue
-        seen_stations.append((norm, st["lon"], st["lat"]))
 
         is_construction = tags.get("railway") == "construction"
         classified = node_corridor_map.get(st["id"])
@@ -478,6 +475,13 @@ def fetch_and_convert(output_path: str = "public/data/corridors.geojson"):
             base_status = "under_construction" if is_construction else "operational"
         else:
             corridor_name, color, base_status = classify_station(st_name, tags, [st["lon"], st["lat"]])
+
+        if any(
+            s_norm == norm and haversine_m(st["lon"], st["lat"], slon, slat) < 600
+            for s_norm, _scorr, slon, slat in seen_stations
+        ):
+            continue
+        seen_stations.append((norm, corridor_name, st["lon"], st["lat"]))
 
         package_id, refined_status = assign_package_id(
             corridor_name,
@@ -508,9 +512,13 @@ def fetch_and_convert(output_path: str = "public/data/corridors.geojson"):
     added_curated = 0
     for name, lon, lat, corridor, color, status, align, pkg_id in CURATED_CMRL_STATIONS:
         norm = name.lower().replace(" metro", "").replace(" junction", "").strip()
-        if any(s_norm == norm or haversine_m(lon, lat, slon, slat) < 250 for s_norm, slon, slat in seen_stations):
+        if any(
+            (s_norm == norm and s_corr == corridor)
+            or haversine_m(lon, lat, slon, slat) < 120
+            for s_norm, s_corr, slon, slat in seen_stations
+        ):
             continue
-        seen_stations.append((norm, lon, lat))
+        seen_stations.append((norm, corridor, lon, lat))
         added_curated += 1
         snapped_lon, snapped_lat = snap_to_corridor_lines(lon, lat, corridor, line_features)
         features.append({
