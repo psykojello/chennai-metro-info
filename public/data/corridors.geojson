@@ -17064,6 +17064,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          80.1999149,
+          13.0853151
+        ]
+      },
+      "properties": {
+        "osm_id": "cmrl/thirumangalam",
+        "package_id": "C2-OP-01",
+        "feature_type": "station",
+        "name": "Thirumangalam",
+        "corridor": "Corridor 2 (Green Line)",
+        "agency": "CMRL",
+        "alignment_type": "underground",
+        "status": "operational",
+        "color": "#16A34A"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           80.238709,
           13.1426284
         ]
@@ -17283,6 +17304,27 @@
         "package_id": "C3-UG-01",
         "feature_type": "station",
         "name": "Purasaiwakkam",
+        "corridor": "Corridor 3 (Purple Line)",
+        "agency": "CMRL",
+        "alignment_type": "underground",
+        "status": "under_construction",
+        "color": "#9333EA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2445751,
+          13.0793816
+        ]
+      },
+      "properties": {
+        "osm_id": "cmrl/kellys",
+        "package_id": "C3-UG-01",
+        "feature_type": "station",
+        "name": "Kellys",
         "corridor": "Corridor 3 (Purple Line)",
         "agency": "CMRL",
         "alignment_type": "underground",
@@ -18315,27 +18357,6 @@
         "alignment_type": "at_grade",
         "status": "under_construction",
         "color": "#14B8A6"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          80.2000005,
-          13.085311
-        ]
-      },
-      "properties": {
-        "osm_id": "cmrl/thirumangalam-green",
-        "package_id": "C2-OP-01",
-        "feature_type": "station",
-        "name": "Thirumangalam",
-        "corridor": "Corridor 2 (Green Line)",
-        "agency": "CMRL",
-        "alignment_type": "underground",
-        "status": "operational",
-        "color": "#16A34A"
       }
     }
   ]
